@@ -1,0 +1,15 @@
+[SddmGreeterTheme]
+Name=sddm-theme-arknights
+Description=sddm-theme-arknights
+Author=axelmychro
+Website=https://github.com/axelmychro/sddm-theme-arknights
+License=GPL-3.0-or-later
+Type=sddm-theme
+Version=1.4
+ConfigFile=Themes/amiya.conf
+Screenshot=Previews/astronaut.png
+MainScript=Main.qml
+TranslationsDirectory=translations
+Theme-Id=sddm-theme-arknights
+Theme-API=2.0
+QtVersion=6
